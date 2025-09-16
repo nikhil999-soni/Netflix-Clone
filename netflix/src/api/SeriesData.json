@@ -1,0 +1,203 @@
+[
+    {
+      "name": "Lovely Runner",
+      "id": "lovely-runner",
+      "img_url": "/images/Lovely Runner.jpg",
+      "rating": "9.8",
+      "description": "Im Sol travels back in time to prevent the tragic fate of her favorite star, Ryu Sun Jae.",
+      "cast": ["Kim Hye Yoon, ", "Byeon Woo Seok, ", "Song Geon Hee"],
+      "genre": ["Romantic Comedy, ", "Fantasy"],
+      "watch_url": "https://www.viki.com/tv/40466c-lovely-runner"
+    },
+    {
+      "name": "Stranger Things",
+      "id": "stranger-things",
+      "img_url": "/images/Stranger Things.jpg",
+      "rating": "8.7",
+      "description": "A group of young friends witness supernatural forces and secret government exploits.",
+      "cast": ["Winona Ryder, ", "David Harbour, ", "Millie Bobby Brown"],
+      "genre": ["Drama, ", "Fantasy, ", "Horror"],
+      "watch_url": "https://www.netflix.com/title/80057281"
+    },
+    {
+      "name": "The Witcher",
+      "id": "the-witcher",
+      "img_url": "/images/The Witcher.jpg",
+      "rating": "8.2",
+      "description": "Geralt of Rivia, a mutated monster-hunter for hire, journeys toward his destiny in a turbulent world.",
+      "cast": ["Henry Cavill, ", "Anya Chalotra, ", "Freya Allan"],
+      "genre": ["Action, ", "Adventure, ", "Drama"],
+      "watch_url": "https://www.netflix.com/title/80189685"
+    },
+    {
+      "name": "Money Heist",
+      "id": "money-heist",
+      "img_url": "/images/Money Heist.jpg",
+      "rating": "8.3",
+      "description": "A criminal mastermind who goes by 'The Professor' plans the biggest heist in recorded history.",
+      "cast": ["Úrsula Corberó, ", "Álvaro Morte, ", "Itziar Ituño"],
+      "genre": ["Action, ", "Crime, ", "Drama"],
+      "watch_url": "https://www.netflix.com/title/80192098"
+    },
+    {
+      "name": "The Crown",
+      "id": "the-crown",
+      "img_url": "/images/The Crown.jpg",
+      "rating": "8.6",
+      "description": "Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the 20th century.",
+      "cast": ["Claire Foy, ", "Olivia Colman, ", "Imelda Staunton"],
+      "genre": ["Biography, ", "Drama, ", "History"],
+      "watch_url": "https://www.netflix.com/title/80025678"
+    },
+    {
+      "name": "Squid Game",
+      "id": "squid-game",
+      "img_url": "/images/Squid Game.jpg",
+      "rating": "8.1",
+      "description": "Hundreds of cash-strapped contestants accept an invitation to compete in children's games for a tempting prize, but the stakes are deadly.",
+      "cast": ["Lee Jung-jae, ", "Park Hae-soo, ", "Wi Ha-joon"],
+      "genre": ["Action, ", "Drama, ", "Mystery"],
+      "watch_url": "https://www.netflix.com/title/81040344"
+    },
+    {
+        "name": "Pushpa 2",
+        "id": "pushpa 2",
+        "img_url": "/images/Pushpa 2.jpg",
+        "rating": "8.7",
+        "description": "As his smuggling empire grows, a brazen Pushpa longs for power and respect on his vengeful journey, while facing old rivals and new.",
+        "cast": ["Allu Arjun, ", "Rashmika Mandanna"],
+        "genre": ["Action, ", "Mystery"],
+        "watch_url": "https://www.netflix.com/in/title/82006666"
+    },
+    {
+        "name": "Animal",
+        "id": "animal",
+        "img_url":"/images/Animal.jpg",
+        "rating":"8.1",
+        "description": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life.",
+        "cast": ["Bobby Deol, ", "Ranbir Kapoor, ", "Rashmika Mandanna"],
+        "genre": ["Action, ","Drama"],
+        "watch_url": "https://www.netflix.com/in/title/81436990"
+    },
+    {
+        "name": "Salaar",
+        "id": "salaar",
+        "img_url":"/images/Salaar.jpg",
+        "rating": "9.8",
+        "description": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes in this saga of power, bloodshed and betrayal.",
+        "cast": ["Prabhas, ", "Prithviraj Sukumaran"],
+        "genre": ["Action, ", "Adventure"],
+        "watch_url": "https://www.netflix.com/in/title/81754782"
+    },
+    {
+        "name": "The Silence",
+        "id": "the silence",
+        "img_url": "/images/The Silence.jpg",
+        "rating": "8.2",
+        "description": "With the world under attack by deadly creatures who hunt by sound, a teen and her family seek refuge outside the city and encounter a mysterious cult.",
+        "cast": ["Stanley Tucci, ", " Kiernan Shipka"],
+        "genre": ["Creature Features, ", "Horror"],
+        "watch_url": "https://www.netflix.com/in/title/81021447"
+    },
+    {
+        "name": "The Mist",
+        "id": "the mist",
+        "img_url": "/images/The Mist.jpg",
+        "rating": "8.1",
+        "description": "Trapped by a mysterious fog, residents of a Maine village discover that it hides nightmarish creatures in this series based on Stephen King's novella.",
+        "cast": ["Morgan Spector, ", "Alyssa Sutherland"],
+        "genre": ["Drama, ", "Horror"],
+        "watch_url": "https://www.netflix.com/in/title/80135414"
+    },
+    {
+        "name": "Artical 15",
+        "id": "artical 15",
+        "img_url": "/images/Artical 15.jpg",
+        "rating": "8.1",
+        "description": "The grim realities of caste discrimination come to light as an entitled but upright city cop ventures into India’s heartland to investigate a murder.",
+        "cast": ["Ayushmann Khurrana, ", " Nassar"],
+        "genre": ["Drama, ", "Action"],
+        "watch_url": "https://www.netflix.com/in/title/81154455"
+    },
+    {
+        "name": "Drishyam",
+        "id": "drishyam",
+        "img_url": "/images/Drishyam.jpg",
+        "rating": "9.8",
+        "description": "An unexceptional man becomes a murder suspect when the son of a high-ranking police official who harassed his daughter goes missing.",
+        "cast": ["Ajay Devgn, ", "Shriya Saran"],
+        "genre": ["Crime, ", "Drama, ", "Mystery"],
+        "watch_url": "https://www.netflix.com/in/title/80068117"
+    },
+    {
+        "name": "Sooryavanshi",
+        "id": "sooryavanshi",
+        "img_url": "/images/Sooryavanshi.jpg",
+        "rating": "8.3",
+        "description": "A fearless, faithful (and only slightly forgetful) Mumbai cop pulls out all the stops — and stunts — to thwart a major conspiracy to attack his city.",
+        "cast": ["Ajay Devgn, ", "Akshay Kumar"],
+        "genre": ["Crime, ", "Action, ", "Adventure"],
+        "watch_url": "https://www.netflix.com/in/title/81144150"
+    },
+    {
+        "name": "RRR",
+        "id": "rrr",
+        "img_url": "/images/RRR.jpg",
+        "rating": "8.7",
+        "description": "A fearless warrior on a perilous mission comes face to face with a steely cop serving British forces in this epic saga set in pre-independent India.",
+        "cast": ["Ram Charan, ", "Ajay Devgn"],
+        "genre": ["Drama, ", "Action, ", "Adventure"],
+        "watch_url": "https://www.netflix.com/in/title/81476453"
+    },
+    {
+        "name": "God Father",
+        "id": "god father",
+        "img_url": "/images/God Father.jpg",
+        "rating": "8.3",
+        "description": "A political leader's death leads to a power struggle. Amid corruption, greed and deceit, an unlikely opponent steps up.",
+        "cast": ["Chiranjeevi, ", "Salman Khan"],
+        "genre": ["Crime, ", "Drama, ", "Action"],
+        "watch_url": "https://www.netflix.com/in/title/81597036"
+    },
+    {
+        "name": "Race 3",
+        "id": "race 3",
+        "img_url": "/images/Race 3.jpg",
+        "rating": "8.1",
+        "description": "After arms dealer Shamsher recruits him for a daring heist, Sikander enters a world of speeding cars, breathtaking action and ruthless betrayal.",
+        "cast": ["Salman Khan, ", "Bobby Deol"],
+        "genre": ["Mystery, ", "Crime, ", "Action"],
+        "watch_url": "https://www.netflix.com/in/title/81587769"
+    },
+    {
+        "name": "Devara",
+        "id": "devara",
+        "img_url": "/images/Devara.jpg",
+        "rating": "8.1",
+        "description": "A mighty warrior takes a stand against the criminal deeds of his village, while his mild-mannered son grows up to walk his own path in this epic drama.",
+        "cast": ["NTR.Jr, ", "Saif Ali Khan, ", "Janhvi Kapoor"],
+        "genre": ["Drama, ", "Action, ", "Adventure"],
+        "watch_url": "https://www.netflix.com/in/title/81728598"
+    },
+    {
+        "name": "Vidamuyarachi",
+        "id": "vidamuyarachi",
+        "img_url":"/images/Vidamuyarachi.jpg",
+        "rating": "8.2",
+        "description": "While struggling with his broken marriage, Arjun is pulled into a desperate search for his wife, Kayal, when she goes missing during a road trip.",
+        "cast": ["Ajith Kumar, ", "Arjun Sarja"],
+        "genre": ["Crime, ", "Mystery, ", "Adventure"],
+        "watch_url": "https://www.netflix.com/in/title/81644287"
+    },
+    {
+        "name": "The King",
+        "id": "the king",
+        "img_url": "/images/The King.jpg",
+        "rating": "8.1",
+        "description": "Wayward Prince Hal must turn from carouser to warrior king as he faces hostilities from inside and outside the castle walls in the battle for England.",
+        "cast": ["Timothée Chalamet, ", "Joel Edgerton"],
+        "genre": ["Drama, ", "Adventure"],
+        "watch_url": "https://www.netflix.com/in/title/80182016"
+    }
+  
+  ]
