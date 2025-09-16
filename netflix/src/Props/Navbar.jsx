@@ -17,3 +17,4 @@ export const Navbar = () => {
     </div>
   )
 }
+
